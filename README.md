@@ -11,7 +11,11 @@ Adds a **Words** column to Anki's deck list showing how many notes (words) each 
 No settings. Disable it under Tools → Add-ons to remove the column. Tested on Anki 26.9.
 
 ## Install
-From AnkiWeb (Tools → Add-ons → Get Add-ons), or download `deck_word_count.ankiaddon` from this repo and double-click it.
+In Anki: **Tools → Add-ons → Get Add-ons…**, paste the code **`1430563050`**, then restart Anki.
+
+AnkiWeb page: https://ankiweb.net/shared/info/1430563050
+
+Or download `deck_word_count.ankiaddon` from this repo and double-click it.
 
 ## License
 MIT
