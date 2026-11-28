@@ -1,4 +1,4 @@
-# Deck Size (Anki add-on)
+# Note Count (Anki add-on)
 
 Adds a column to Anki's deck list showing how many **notes** (or **cards**) each deck holds, including its subdecks.
 

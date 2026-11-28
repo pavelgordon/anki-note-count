@@ -1,4 +1,4 @@
-"""Deck Size: adds a column to the deck list with how many notes (or cards) each deck holds, subdecks included.
+"""Note Count: adds a column to the deck list with how many notes (or cards) each deck holds, subdecks included.
 Settings (Tools > Add-ons > Config): "count" = "notes" or "cards"; "column_title" = your own label, empty = automatic.
 Read-only: only counts, never changes the collection."""
 import html
